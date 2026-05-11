@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="24" viewBox="0 0 100 24">
+  <rect width="100" height="24" rx="12" fill="#8B5CF6"></rect>
+
+  <!-- Cube icon -->
+  <g transform="translate(8,6)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 0 l6 3 -6 3 -6 -3 z"></path>
+    <path d="M0 3 v6 l6 3 6 -3 v-6"></path>
+    <path d="M6 6 v6"></path>
+  </g>
+
+  <!-- Text -->
+  <text x="58" y="12" font-family="Segoe UI, Arial" font-size="10.5" fill="#FFFFFF" font-weight="600" text-anchor="middle" dominant-baseline="middle">
+    S0A
+  </text>
+</svg>

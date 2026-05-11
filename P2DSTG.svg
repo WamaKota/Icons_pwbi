@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="24" viewBox="0 0 120 24">
+  <rect width="120" height="24" rx="12" fill="#3B82F6"></rect>
+
+  <!-- Truck icon -->
+  <g transform="translate(8,6)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="3" width="10" height="6" rx="1.5"></rect>
+    <path d="M10 4 h4 l2 2 v3 h-6 z"></path>
+    <circle cx="3" cy="11" r="1.5" fill="#FFFFFF" stroke="none"></circle>
+    <circle cx="11" cy="11" r="1.5" fill="#FFFFFF" stroke="none"></circle>
+  </g>
+
+  <!-- Text -->
+  <text x="68" y="12" font-family="Segoe UI, Arial" font-size="10.5" fill="#FFFFFF" font-weight="600" text-anchor="middle" dominant-baseline="middle">
+    P2DSTG
+  </text>
+</svg>
